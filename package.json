@@ -1,0 +1,8 @@
+{
+  "name": "history-list-slice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Per-user history list route with a role and scope rule, runnable alone",
+  "scripts": { "test": "node test/run-all.js" },
+  "engines": { "node": ">=22.13" }
+}
